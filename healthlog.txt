@@ -1,0 +1,31 @@
+===== System Health Check - 2025-10-29 17:15:42 =====
+
+>> System Date and Time:
+Wed Oct 29 17:15:42 IST 2025
+
+>> System Uptime:
+up 2 hours, 47 minutes
+
+>> CPU Load (from uptime):
+ 17:15:42 up 2:47,  2 users,  load average: 0.30, 0.22, 0.18
+
+>> Memory Usage (MB):
+              total        used        free      shared  buff/cache   available
+Mem:           7972        2563        3947         234        1461        5109
+Swap:          2047           0        2047
+
+>> Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       100G   45G   51G  47% /
+
+>> Top 5 Memory-Consuming Processes:
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root      1034  0.7  3.5 427692 28512 ?        Ss   16:55   0:05 /usr/bin/python3
+mysql     1123  1.2  2.9 1198328 23812 ?       Sl   16:50   0:12 mysqld
+www-data  1210  0.3  2.0  712456 16200 ?       S    16:58   0:02 nginx: worker process
+
+>> Service Status Check:
+✔ nginx is running
+✔ ssh is running
+
+===== End Health Check: 2025-10-29 17:15:42 =====
